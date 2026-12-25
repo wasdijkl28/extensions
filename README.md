@@ -1,24 +1,30 @@
-# Keiyoushi Extensions
+# BatCave Collections
 
-### Please give the repo a :star:
+### Mihon Extension Repository
 
-| Build | Need Help? |
-|-------|---------|
-| [![CI](https://github.com/keiyoushi/extensions-source/actions/workflows/build_push.yml/badge.svg)](https://github.com/keiyoushi/extensions-source/actions/workflows/build_push.yml) | [![Discord](https://img.shields.io/discord/1193460528052453448.svg?label=discord&labelColor=7289da&color=2c2f33&style=flat)](https://discord.gg/3FbCpdKbdY) |
+A personal Mihon extension repository for **BatCave Collections**.
 
 ## Usage
-**If you are new to repository/extensions, please read the [Keiyoushi Getting Started guide](https://keiyoushi.github.io/docs/guides/getting-started#adding-the-extension-repo) first.**
 
-* You can add our repo by visiting the [Keiyoushi Website](https://keiyoushi.github.io/add-repo)
-* Otherwise, copy & paste the following URL: https://github.com/keiyoushi/extensions/raw/repo/index.pb
+You can add this repository to Mihon by visiting the [BatCave Collections Website](https://wasdijkl28.github.io/extensions/).
 
-### Source Code
+Alternatively, copy and paste this URL into Mihon:
 
-https://github.com/keiyoushi/extensions-source
+```text
+https://github.com/wasdijkl28/extensions/raw/repo/index.pb
+```
 
-### Report issues
+## Extension
 
-https://github.com/keiyoushi/extensions-source/issues/new/choose
+- **Name:** BatCave Collections
+- **Package:** `eu.kanade.tachiyomi.extension.en.batcavecollections`
+- **Source:** [BatCave](https://batcave.biz)
 
-### Others
-If you're not using any of the above fork then manually download and update extensions from [the listing page](https://keiyoushi.github.io/extensions/)
+## Source Code
+
+https://github.com/wasdijkl28/extensions-source
+
+## Report Issues
+
+https://github.com/wasdijkl28/extensions-source/issues
+
