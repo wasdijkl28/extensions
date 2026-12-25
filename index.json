@@ -12,13 +12,13 @@
         "name": "BatCave Collections",
         "packageName": "eu.kanade.tachiyomi.extension.en.batcavecollections",
         "resources": {
-          "apkUrl": "https://github.com/wasdijkl28/extensions/releases/download/75c4c7c/tachiyomi-en.batcavecollections-v1.6.4.apk",
+          "apkUrl": "https://github.com/wasdijkl28/extensions/releases/download/e4458a5/tachiyomi-en.batcavecollections-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/wasdijkl28/extensions-source@main/src/en/batcavecollections/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/wasdijkl28/extensions/releases/download/75c4c7c/tachiyomi-en.batcavecollections-v1.6.4.jar"
+          "jarUrl": "https://github.com/wasdijkl28/extensions/releases/download/e4458a5/tachiyomi-en.batcavecollections-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
